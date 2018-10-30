@@ -15,8 +15,8 @@ On first launch of Exile Diary, the configuration window will be displayed.
 5. After filling in everything, click `Save`.
 ![](https://i.imgur.com/tTlxEdd.png)
 
-6. If all goes well, the configuration window should reload with a new option to upload an item filter for your active character. Click on the box to select one from your item filter directory (usually `Documents/My Games/Path of Exile`).
-![](https://i.imgur.com/VD0vKjw.png), and then click `Save` again.
+6. If all goes well, the configuration window should reload with a new option to upload an item filter for your active character. Click on the box to select one from your item filter directory (usually `Documents/My Games/Path of Exile`), and then click `Save` again.
+![](https://i.imgur.com/VD0vKjw.png)
 
 7. You're all set!
 
