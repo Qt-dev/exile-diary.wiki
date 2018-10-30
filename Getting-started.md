@@ -1,14 +1,22 @@
 ### Configuration
 
-First, enter your PoE account name and your [POESESSID](https://github.com/Stickymaddness/Procurement/wiki/SessionID).
+1. Enter your PoE account name and your [POESESSID](https://github.com/Stickymaddness/Procurement/wiki/SessionID).
 ![](https://i.imgur.com/11P56Yo.png)  
 
-Then click on the box# 
-![](https://i.imgur.com/J0jNvZ3.png)
+2. Click on the box in the next section to load your list of characters, and select one from the list.  
+![](https://i.imgur.com/J0jNvZ3.png)  
 
-
+3. Select the location of your Client.txt log file (usually in the `/logs` subdirectory of the PoE game directory).
 ![](https://i.imgur.com/lvWMLpF.png)
-![](https://i.imgur.com/QuF5xBo.png)
+
+4. Select the directory where PoE screenshots are saved (usually `Documents/My Games/Path of Exile/Screenshots`).  
+![](https://i.imgur.com/QuF5xBo.png)  
+
+5. After filling in everything, click `Save`.
 ![](https://i.imgur.com/tTlxEdd.png)
+
+6. If all goes well, the configuration window should reload with a new option to upload an item filter for your active character. Click on the box to select one from your item filter directory (usually `Documents/My Games/Path of Exile`).
 ![](https://i.imgur.com/VD0vKjw.png)
+
+
 ![](https://i.imgur.com/WdWW5mB.png)
