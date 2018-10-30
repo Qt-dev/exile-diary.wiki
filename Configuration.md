@@ -1,4 +1,4 @@
-### Configuration
+On first launch of Exile Diary, the configuration window will be displayed.
 
 1. Enter your PoE account name and your [POESESSID](https://github.com/Stickymaddness/Procurement/wiki/SessionID).
 ![](https://i.imgur.com/11P56Yo.png)  
@@ -19,4 +19,3 @@
 ![](https://i.imgur.com/VD0vKjw.png)
 
 
-![](https://i.imgur.com/WdWW5mB.png)
