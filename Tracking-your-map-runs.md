@@ -1,7 +1,8 @@
 
 1. After entering a map, switch the minimap to fullscreen mode  
 
-2. Move around until the area name and monster level are on a clear dark background, example below. (See [tips for taking a good screenshot](https://github.com/briansd9/exile-diary/wiki/Tips-for-taking-a-good-screenshot))  
+2. Move around until the area name and monster level are on a clear dark background, example below. (See [tips for taking a good screenshot](https://github.com/briansd9/exile-diary/wiki/Tips-for-taking-a-good-screenshot))
+
 ![](https://i.imgur.com/eYpWdvq.png)  
 
 3. Take a screenshot (default hotkey: `F8`) for Exile Diary to extract the area info and mod list from  
