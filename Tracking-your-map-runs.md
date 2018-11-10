@@ -1,3 +1,6 @@
+**Major change v0.1.6:** No manual input is required. Just start up Exile Diary and go! Everything you pick up in your maps will be logged automatically.
+
+**Optional:** If you are interested in keeping detailed information about the maps you run (tier, delve depth, IIQ/IIR/packsize, map mods) you will need to take a screenshot of this information. Here's how:
 
 1. After entering a map, switch the minimap to fullscreen mode  
 
@@ -7,10 +10,5 @@
 
 3. Take a screenshot (default hotkey: `F8`) for Exile Diary to extract the area info and mod list from  
 
-4. After finishing your map, just open a new one and go back to step 1. Exile Diary will automatically process your previous map run when it detects that a new map has been entered.  
-
-5. **Optional:** If you want to manually signal Exile Diary to process your map run (when you're done playing for the night, for example), send yourself a whisper message containing only the word "end"  
+4. **Optional:** If you want to manually signal Exile Diary to process your map run (when you're done playing for the night, for example), send yourself a whisper message containing only the word "end"  
 ![](https://i.imgur.com/6A8ACys.png)  
-
-
-
