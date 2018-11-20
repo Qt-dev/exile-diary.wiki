@@ -6,7 +6,7 @@ On first launch of Exile Diary, the configuration window will be displayed.
 2. Click on the box in the next section to load your list of characters, and select one from the list.  
 ![](https://i.imgur.com/J0jNvZ3.png)  
 
-3. Select the location of your Client.txt log file (usually in the `/logs` subdirectory of the PoE game directory).
+3. Select the location of your Client.txt log file (should be in the `/logs` subdirectory of the PoE game directory).
 ![](https://i.imgur.com/lvWMLpF.png)
 
 4. Select the directory where PoE screenshots are saved (usually `Documents/My Games/Path of Exile/Screenshots`).  
