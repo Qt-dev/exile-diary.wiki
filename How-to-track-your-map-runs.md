@@ -10,5 +10,5 @@
 
 3. Take a screenshot (default hotkey: `F8`) for Exile Diary to extract the area info and mod list from  
 
-4. **Optional:** If you want to manually signal Exile Diary to process your map run (when you're done playing for the night, for example), send yourself a whisper message containing only the word "end"  
+4. **Optional:** If you want to manually signal Exile Diary to process your map run (when you're done playing for the night, for example), send yourself a whisper message containing only the word "end" when you're back in your hideout
 ![](https://i.imgur.com/6A8ACys.png)  
