@@ -1,9 +1,13 @@
-If you have any problems, let me ([/u/briansd9](http://reddit.com/u/briansd9)) know.
+If you have any problems, let me know - you can contact me in the following ways:
+- create a [new issue](https://github.com/briansd9/exile-diary/issues) here on Github
+- [/u/briansd9](http://reddit.com/u/briansd9) on reddit
 
-There's a log file at `%appdata%/exile-diary/log.txt` that might provide useful information.
+Please include your log file (`%appdata%/exile-diary/log.txt`) with every bug report.
 
 ### Known issues (high priority fixes in **bold**):
-- Only works when game language is set to English
 - Unable to properly capture area info for areas with no mods (story zones in Standard, for example) 
+- Only works when game language is set to English
+
+### Known issues that can't be fixed at the moment:
 - Running the same map multiple times consecutively may cause some map runs to be merged together
 - Can't track delve area mods per node (limited to the mods in the node you start from)
