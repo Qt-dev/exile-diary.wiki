@@ -15,7 +15,10 @@
 6. After filling in everything, click `Save`.
 ![](https://i.imgur.com/tTlxEdd.png)
 
-7. If all goes well, the configuration window should reload with a new option to upload an item filter for your active character. Click on the box to select one from your item filter directory (usually `Documents/My Games/Path of Exile`), and then click `Save` again.
+7. If all goes well, the configuration window should reload with a new option to upload an item filter for your active character. This will allow your items to be displayed as the item filter would render them:
+![](https://user-images.githubusercontent.com/10414098/76869382-2f417b80-68a3-11ea-9d9c-7788781c876a.JPG)
+
+Click on the box to select one from your item filter directory (usually `Documents/My Games/Path of Exile`), and then click `Save` again.
 ![](https://i.imgur.com/VD0vKjw.png)
 
 8. Next, select which tabs to use for calculating the net worth of your in-game stash:  
