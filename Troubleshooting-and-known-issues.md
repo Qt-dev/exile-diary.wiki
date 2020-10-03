@@ -4,9 +4,18 @@ If you have any problems, let me know - you can contact me in the following ways
 
 Please include your log file (`%appdata%/exile-diary/log.txt`) with every bug report.
 
+
+***
+
+### My map runs aren't being logged!
+Please check the following:
+- The game language must be set to English
+- Local chat must be turned on
+
+***
+
 ### Known issues (high priority fixes in **bold**):
 - Unable to properly capture area info for areas with no mods (story zones in Standard, for example) 
-- Only works when game language is set to English
 
 ### Known issues that can't be fixed at the moment:
 - Running the same map multiple times consecutively may cause some map runs to be merged together
