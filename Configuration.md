@@ -6,7 +6,10 @@
 3. Click on the box in the next section to load your list of characters, and select one from the list.  
 ![](https://i.imgur.com/J0jNvZ3.png)  
 
-4. Select the location of your Client.txt log file (should be in the `/logs` subdirectory of the PoE game directory).
+4. Select the location of your Client.txt log file (should be in one of the following locations:)
+- `<PoE install directory>/logs/`  
+- `Program Files (x86)/Steam/steamapps/common/Path of Exile/logs/`  
+
 ![](https://i.imgur.com/lvWMLpF.png)
 
 5. If you want to keep track of map mods, select the directory where PoE screenshots are saved (usually `Documents/My Games/Path of Exile/Screenshots`).
