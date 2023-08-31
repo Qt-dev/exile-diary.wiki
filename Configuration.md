@@ -1,4 +1,4 @@
-1. Download the installer (`exile-diary-setup-[version].exe`) from the [releases page](https://github.com/briansd9/exile-diary/releases) and run it. On first launch of Exile Diary, the configuration window will be displayed.
+1. Download the installer (`exile-diary-setup-[version].exe`) from the [releases page](https://github.com/qt-dev/exile-diary/releases) and run it. On first launch of Exile Diary, the configuration window will be displayed.
 
 2. Enter your PoE account name and your [POESESSID](https://github.com/Stickymaddness/Procurement/wiki/SessionID).
 ![](https://i.imgur.com/11P56Yo.png)  
@@ -27,6 +27,6 @@ Click on the box to select one from your item filter directory (usually `Documen
 8. Next, select which tabs to use for calculating the net worth of your in-game stash:  
 ![](https://i.imgur.com/XiQydRu.png)
 
-9. You're all set! Next, [learn how to track your map runs](https://github.com/briansd9/exile-diary/wiki/How-to-track-your-map-runs).
+9. You're all set! Next, [learn how to track your map runs](https://github.com/qt-dev/exile-diary/wiki/How-to-track-your-map-runs).
 
 
