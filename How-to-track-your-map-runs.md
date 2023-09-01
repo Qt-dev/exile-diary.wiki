@@ -44,7 +44,7 @@ To read these stats follow these steps:
 
 1. After entering the area, switch the minimap to fullscreen mode (press `Tab` and make sure the minimap does not show on the top right of your screen and the map mods are listed there instead)
 
-2. Move around until the area name and monster level are on as much of a clear dark background as you can, example below. (See [tips for taking a good screenshot](https://github.com/qt-dev/exile-diary/wiki/Tips-for-taking-a-good-screenshot))
+2. Move around until the area name and monster level are on as much of a clear dark background as you can, example below. (See [tips for taking a good screenshot](#taking-a-good-screenshot))
 
 ![](https://i.imgur.com/eYpWdvq.png)
 
@@ -80,7 +80,7 @@ The app will say "Tracking unknown" when entering a new Run area.
 
 This error will happen when the screenshot failed to detect the beginning and the end of the mods.
 
-Make sure the game is not in a resolution that leaves black bars on the side of the game, which would trick the detection, and try to follow these [tips for taking a good screenshot](https://github.com/qt-dev/exile-diary/wiki/Tips-for-taking-a-good-screenshot).
+Make sure the game is not in a resolution that leaves black bars on the side of the game, which would trick the detection, and try to follow these [tips for taking a good screenshot](#taking-a-good-screenshot).
 
 
 # Tips
