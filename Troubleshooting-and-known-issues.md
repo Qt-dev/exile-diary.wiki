@@ -1,22 +1,21 @@
+# Asking for help
+
 If you have any problems, let me know - you can contact me in the following ways:
-- create a [new issue](https://github.com/briansd9/exile-diary/issues) here on Github
-- [/u/briansd9](http://reddit.com/u/briansd9) on reddit
+- create a [new issue](https://github.com/qt-dev/exile-diary/issues) here on Github
+- come and report your issue on [discord](https://discord.gg/CajttP5aR2)
 
-Please include your log file (`%appdata%/exile-diary/log.txt`) with every bug report.
-
-
-***
-
-### My map runs aren't being logged!
-Please check the following:
-- The game language must be set to English
-- Local chat must be turned on
+Feel free to include your log file (`%appdata%/exile-diary/log.txt`) your report.
+**WARNING**: Your log file includes most of the chat Exile Diary can read. If you do not want to share this, send the logs in private.
 
 ***
 
-### Known issues (high priority fixes in **bold**):
-- Unable to properly capture area info for areas with no mods (story zones in Standard, for example) 
+# Known Issues
 
-### Known issues that can't be fixed at the moment:
-- Running the same map multiple times consecutively may cause some map runs to be merged together
+## Issues with Map Tracking
+Please refer to [The page about Map tracking](https://github.com/Qt-dev/exile-diary/wiki/How-to-track-your-map-runs#common-errors)
+
+### Known issues:
 - Can't track delve area mods per node (limited to the mods in the node you start from)
+- "Object is Destroyed" Error -> This is related to the overlay. Kill all Exile Diary processes and run it again.
+- Bosses added after Maven are not tracked
+- Pricing is acting weirdly for stackable items
