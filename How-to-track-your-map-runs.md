@@ -81,3 +81,19 @@ The app will say "Tracking unknown" when entering a new Run area.
 This error will happen when the screenshot failed to detect the beginning and the end of the mods.
 
 Make sure the game is not in a resolution that leaves black bars on the side of the game, which would trick the detection, and try to follow these [tips for taking a good screenshot](https://github.com/qt-dev/exile-diary/wiki/Tips-for-taking-a-good-screenshot).
+
+
+# Tips
+
+## Taking a good screenshot
+
+* Zooming in (by scrolling the mousewheel forward) can help.
+* It's best to take the screenshot right after entering the map, but if it's not safe (monsters in sight, for instance) any time before you leave the area is OK.
+* The background doesn't have to be completely black, as long as the area name and level are readable.
+* Some samples of "good enough" screenshots:  
+![](https://i.imgur.com/gheNF4A.png)  
+![](https://i.imgur.com/X9MrR23.png)  
+![](https://i.imgur.com/Wt0mFSX.png)  
+![](https://i.imgur.com/uHLDVCd.png)  
+![](https://i.imgur.com/OR5qqPq.png)  
+
