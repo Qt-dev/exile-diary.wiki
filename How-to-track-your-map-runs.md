@@ -48,7 +48,7 @@ To read these stats follow these steps:
 
 ![](https://i.imgur.com/eYpWdvq.png)
 
-3. Take a screenshot (default hotkey: `F8`) for Exile Diary to extract the area info and mod list from.
+3. Take a screenshot (default hotkey in the tool: `CTRL+F8`) for Exile Diary to extract the area info and mod list from.
 
 The overlay will list the stats it read from the screenshot. If it did not catch any of the stats (IIR/IIQ/Map Tier) correctly, feel free to take another screenshot. It is using character recognition, it can be weird sometimes.
 
